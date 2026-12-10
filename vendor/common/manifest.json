@@ -30,7 +30,8 @@
     },
 
     "background": {
-        "service_worker": "js/extension.js"
+        "service_worker": "js/extension.js",
+        "scripts": ["js/extension.js"]
     },
 
     "permissions": [
